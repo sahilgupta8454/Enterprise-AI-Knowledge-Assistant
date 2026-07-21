@@ -1,0 +1,11 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# Build output
+frontend/dist/
